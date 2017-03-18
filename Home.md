@@ -7,18 +7,18 @@ A tool for bulk-editing JSON data, inspired by an API refactor project.
 4. The resulting JSON will output to the output tab.
 
 ## Transformations
-### Delete (WIP: 90%)
+### Delete
 Delete the currently selected key. If the route from the stem of the JSON tree to the key crosses one or more arrays, the deletion will recurse and propagate through all objects which meet the same path, ignoring array indexes.
 
-### Rename (TODO)
+### Rename
 Same as above, but for renaming a key.
 
-### Extract by Id (TODO)
-To convert an array of objects into an object of objects. The value from the selected key becomes the look-up key of the object. [Example](https://github.com/ElGoorf/json-refactor/issues/4).
+### Hashify
+To convert an array of objects into an object of objects. The value from the selected key becomes the look-up key of the value. [Example](https://github.com/ElGoorf/json-refactor/issues/4).
 
 # Set-up
-I plan on hosting this publicly myself, but if you want to run the app yourself, then it's the same basic 3 steps as most other projects:
+I'm hosting this [publicly](https://tools.notmybase.com/json-refactor/), but if you want to run the app yourself, then it's the same basic 3 steps as most other projects:
 
 1. git checkout
 2. npm install
-3. npm start
+3. `npm start` for dev or `webpack -p` for production
